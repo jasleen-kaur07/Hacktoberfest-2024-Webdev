@@ -39,6 +39,7 @@ function stopStopwatch() {
 function resetStopwatch() {
     clearInterval(intervalId);
     elapsedTime = 0;
+    startTime = null; // Reset start time
     display.textContent = "00:00:00";
     laps.length = 0; // Clear the laps array
     lapsContainer.innerHTML = ""; // Clear the laps display
